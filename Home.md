@@ -1,3 +1,5 @@
+![](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHkpexs1ksaFeM6gSxmplwzk5xU2jB4E9fOD4gJKvmLCiGPDVw)
+
 Щасливого Різдва
 Романтична комедія, натхненна відомим хітом Джорджа Майкла «Last Christmas».
 
